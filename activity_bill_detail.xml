@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_soft_lavender"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/card_white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:background="@color/vibrant_cyan" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✏️ Bill Record Details (Editable)"
+                    android:textColor="@color/royal_indigo"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- Month -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📅 Billing Month"
+                    android:textStyle="bold"
+                    android:textColor="@color/royal_indigo" />
+
+                <Spinner
+                    android:id="@+id/spinnerDetailMonth"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/bg_input_field" />
+
+                <!-- Units -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔌 Electricity Units Used (1 - 1000 kWh)"
+                    android:textStyle="bold"
+                    android:textColor="@color/vibrant_cyan" />
+
+                <EditText
+                    android:id="@+id/etDetailUnits"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="14dp"
+                    android:inputType="numberDecimal"
+                    android:paddingHorizontal="14dp"
+                    android:background="@drawable/bg_input_field" />
+
+                <!-- Rebate -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="🏷️ Rebate Percentage (0% - 5%)"
+                        android:textStyle="bold"
+                        android:textColor="@color/electric_violet" />
+
+                    <TextView
+                        android:id="@+id/tvDetailRebateValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0.0%"
+                        android:textStyle="bold"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="4dp"
+                        android:background="@drawable/bg_pill_badge"
+                        android:textColor="@color/electric_violet" />
+                </LinearLayout>
+
+                <SeekBar
+                    android:id="@+id/seekBarDetailRebate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:progressTint="@color/electric_violet"
+                    android:thumbTint="@color/sunny_amber"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Computed Charges Gradient Box -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_result_gradient"
+                    android:padding="14dp"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total Charges (Before Rebate):"
+                        android:textColor="#E0F2F1"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailTotalCharges"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="RM 0.00"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/white"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Final Cost (After Rebate):"
+                        android:textColor="#FFF59D"
+                        android:textSize="13sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailFinalCost"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="RM 0.00"
+                        android:textStyle="bold"
+                        android:textSize="20sp"
+                        android:textColor="#FFF59D" />
+                </LinearLayout>
+
+                <!-- Update & Delete Buttons -->
+                <Button
+                    android:id="@+id/btnUpdateBill"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="✅ Update &amp; Save Changes"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/emerald_green"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="10dp" />
+
+                <Button
+                    android:id="@+id/btnDeleteBill"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="🗑️ Delete Bill Record"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/crimson_red"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>

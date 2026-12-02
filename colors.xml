@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vibrant Primary & Accent Colors -->
+    <color name="royal_indigo">#3F51B5</color>
+    <color name="royal_indigo_dark">#283593</color>
+    <color name="electric_violet">#6A1B9A</color>
+    <color name="vibrant_cyan">#00ACC1</color>
+    <color name="sunny_amber">#FF8F00</color>
+    <color name="coral_orange">#F4511E</color>
+    <color name="emerald_green">#00897B</color>
+    <color name="emerald_dark">#00695C</color>
+    <color name="crimson_red">#D32F2F</color>
+
+    <!-- Soft Tinted Card & Banner Backgrounds -->
+    <color name="bg_soft_lavender">#F3F4FA</color>
+    <color name="tint_amber_bg">#FFF8E1</color>
+    <color name="tint_amber_border">#FFB300</color>
+    <color name="tint_cyan_bg">#E0F7FA</color>
+    <color name="tint_cyan_border">#00ACC1</color>
+    <color name="tint_purple_bg">#F3E5F5</color>
+    <color name="tint_emerald_bg">#E0F2F1</color>
+    <color name="tint_emerald_border">#26A69A</color>
+    <color name="tint_coral_bg">#FBE9E7</color>
+
+    <!-- Text & Neutral Colors -->
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#1A237E</color>
+    <color name="text_dark_body">#263238</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

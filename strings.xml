@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VoltWise Bill Estimator</string>
+    <string name="student_name">[YOUR FULL NAME HERE]</string>
+    <string name="student_id">[YOUR STUDENT ID HERE]</string>
+    <string name="course_info">ICT602 — Mobile Technology and Development</string>
+    <string name="github_url">https://github.com/yourusername/ElectricityBillEstimator</string>
+    <string name="copyright_statement">© 2026 [YOUR FULL NAME HERE]. All Rights Reserved.\nDeveloped for UiTM ICT602 Individual Assignment.</string>
+</resources>
